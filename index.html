@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="PraiaPuzzle: quebra-cabeça de cadeias. Uma bolinha estoura a outra e cada estouro toca uma nota. Um jogo da Praia Apps.">
+<title>PraiaPuzzle</title>
+<style>
+:root { --bg: #f7f2fc; --fg: #2a1245; --muted: #6a5580; --line: #dccdee; --accent: #7b3fd0; --card: #ffffff; }
+@media (prefers-color-scheme: dark) { :root { --bg: #1b0637; --fg: #f1e8fb; --muted: #b9a3d4; --line: #3a1d62; --accent: #c39bff; --card: #2a0d55; color-scheme: dark; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: system-ui, 'Segoe UI', sans-serif; font-size: 16px; line-height: 1.6; }
+.pagina { max-width: 44rem; margin: 0 auto; padding: 2.5rem 16px 4rem; display: flex; flex-direction: column; gap: 1.5rem; }
+header { display: flex; flex-direction: column; gap: .35rem; }
+.marca { font-weight: 800; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+h1 { font-weight: 900; font-size: clamp(1.8rem, 5vw, 2.4rem); line-height: 1.1; margin: 0; }
+.data { color: var(--muted); font-size: .9rem; margin: 0; }
+section { display: flex; flex-direction: column; gap: 1rem; }
+h3 { font-weight: 800; font-size: 1.02rem; margin: 0; }
+.item { display: flex; flex-direction: column; gap: .25rem; }
+.item p, section > p { margin: 0; }
+.links a { color: var(--accent); font-weight: 600; }
+.contato { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.1rem; display: flex; flex-direction: column; gap: .2rem; }
+.contato .rotulo { font-size: .8rem; color: var(--muted); }
+.contato .email { font-weight: 600; user-select: all; word-break: break-all; }
+</style>
+</head>
+<body>
+<main class="pagina">
+<header>
+	<span class="marca">Praia Apps</span>
+	<h1>PraiaPuzzle</h1>
+	<p>Quebra-cabeça de cadeias: a bolinha solta numa coluna atira na vizinha para onde a seta aponta, a atingida atira também, e você estoura todas as pérolas. Cada estouro toca a próxima nota da música da fase. Sem relógio: pense à vontade. Para Android e Windows.</p>
+	<p lang="en">A chain puzzle: one ball pops the next, and every pop plays a note of the level's song. No clock, just think. For Android and Windows.</p>
+</header>
+<section class="links"><a href="privacidade.html">Política de privacidade · Privacy policy</a></section>
+<div class="contato"><span class="rotulo">Contato · Contact</span><span class="email">rhuangpc@gmail.com</span></div>
+</main>
+</body>
+</html>
